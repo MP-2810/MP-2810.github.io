@@ -13,66 +13,74 @@
 <meta name="description" content="1. **shell：** fish
 2. **terminal：** kitty
 3. **显示服务器协议：** wayland + xwayland （考虑wayback中）
-4. **登录守护程序：** greetd（修改fish的配置文件即可，并不需要greetd）
-5. **图形库：** gtk3 gtk4 qt5 qt6（Hyprland好像不需要QT？）
+4. **登录守护程序：**  无（修改fish的配置文件自启start-hyprland即可）
+5. **图形库：** gtk3 gtk4 qt5-base qt6-base（Qt 程序另需 qt5-wayland / qt6-wayland，Hyprland 本身不依赖 Qt）
 6. **身份验证守护进程：** hyprpolkitagent
 7. **应用程序启动器：** fuzzel
 8. **系统信息获取工具：** fastfetch
 9. **文本编辑器：** vim & neovim
-10. **锁屏组件：** hyprlock
-11. **状态栏（面板）：** 未定，暂用waybar
-12. **输入法：** fcitx5
+10. **锁屏组件：** hyprlock（未装 hypridle，暂无自动锁屏与熄屏）
+11. **状态栏（面板）：** waybar
+12. **输入法：** fcitx5（rime 雾凇拼音）
 13. **TUI文件资源管理器：** yazi
 14. **GUI文件资源管理器：** thunar
-15. **图片查看工具GUI：** gradia
-16. **视频查看工具：** VLC
+15. **图片查看工具GUI：** gradia | tensaku
+16. **视频查看工具：** VLC（mpv 作备用）
 17. **图片缩略图功能：** tumbler
 18. **视频缩略图功能：** ffmpegthumbnailer
 19. **PDF缩略图功能：** poppler-glib
-20. **U盘及其他硬盘检测工具：** gvfs-smb
+20. **U盘及其他硬盘检测工具：** gvfs-smb + gvfs-mtp
 21. **压缩解压缩软件：** file-roller
 22. **右键菜单解压缩功能：** thunar-archive-plugin
-23. **壁纸引擎及其GUI：** swww + waypaper | papyrus
-24. **音乐播放工具：** go-musicfox
+23. **壁纸引擎及其GUI：** awww + waypaper（backend = awww）｜papyrus-wallpaper
+24. **音乐播放工具：** go-musicfox | Folia
 25. **多显示器管理工具：** nwg-displays
 26. **屏幕光标工具：** libxcursor(默认) + hyprcursor
 27. **音量调节GUI：** pavucontrol
 28. **亮度调节工具：** brightnessctl
-29. **截图、坐标选取工具：** grim + slurp
+29. **截图、坐标选取工具：** mark-shot（底层 grim + slurp）
 30. **剪切板：** copyq
-31. **磁盘管理TUI工具：** btop。">
+31. **磁盘管理TUI工具：** btop
+32. **通知守护进程：** mako
+33. **网络托盘：** nm-applet
+34. **蓝牙托盘：** blueman-applet
+35. **代理客户端：** v2rayN。">
 <meta property="og:title" content="我的hyprland组件配置清单">
 <meta property="og:description" content="1. **shell：** fish
 2. **terminal：** kitty
 3. **显示服务器协议：** wayland + xwayland （考虑wayback中）
-4. **登录守护程序：** greetd（修改fish的配置文件即可，并不需要greetd）
-5. **图形库：** gtk3 gtk4 qt5 qt6（Hyprland好像不需要QT？）
+4. **登录守护程序：**  无（修改fish的配置文件自启start-hyprland即可）
+5. **图形库：** gtk3 gtk4 qt5-base qt6-base（Qt 程序另需 qt5-wayland / qt6-wayland，Hyprland 本身不依赖 Qt）
 6. **身份验证守护进程：** hyprpolkitagent
 7. **应用程序启动器：** fuzzel
 8. **系统信息获取工具：** fastfetch
 9. **文本编辑器：** vim & neovim
-10. **锁屏组件：** hyprlock
-11. **状态栏（面板）：** 未定，暂用waybar
-12. **输入法：** fcitx5
+10. **锁屏组件：** hyprlock（未装 hypridle，暂无自动锁屏与熄屏）
+11. **状态栏（面板）：** waybar
+12. **输入法：** fcitx5（rime 雾凇拼音）
 13. **TUI文件资源管理器：** yazi
 14. **GUI文件资源管理器：** thunar
-15. **图片查看工具GUI：** gradia
-16. **视频查看工具：** VLC
+15. **图片查看工具GUI：** gradia | tensaku
+16. **视频查看工具：** VLC（mpv 作备用）
 17. **图片缩略图功能：** tumbler
 18. **视频缩略图功能：** ffmpegthumbnailer
 19. **PDF缩略图功能：** poppler-glib
-20. **U盘及其他硬盘检测工具：** gvfs-smb
+20. **U盘及其他硬盘检测工具：** gvfs-smb + gvfs-mtp
 21. **压缩解压缩软件：** file-roller
 22. **右键菜单解压缩功能：** thunar-archive-plugin
-23. **壁纸引擎及其GUI：** swww + waypaper | papyrus
-24. **音乐播放工具：** go-musicfox
+23. **壁纸引擎及其GUI：** awww + waypaper（backend = awww）｜papyrus-wallpaper
+24. **音乐播放工具：** go-musicfox | Folia
 25. **多显示器管理工具：** nwg-displays
 26. **屏幕光标工具：** libxcursor(默认) + hyprcursor
 27. **音量调节GUI：** pavucontrol
 28. **亮度调节工具：** brightnessctl
-29. **截图、坐标选取工具：** grim + slurp
+29. **截图、坐标选取工具：** mark-shot（底层 grim + slurp）
 30. **剪切板：** copyq
-31. **磁盘管理TUI工具：** btop。">
+31. **磁盘管理TUI工具：** btop
+32. **通知守护进程：** mako
+33. **网络托盘：** nm-applet
+34. **蓝牙托盘：** blueman-applet
+35. **代理客户端：** v2rayN。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://MP-2810.github.io/post/wo-de-hyprland-zu-jian-pei-zhi-qing-dan.html">
 <meta property="og:image" content="https://github.githubassets.com/favicons/favicon.svg">
@@ -137,34 +145,38 @@ body{box-sizing: border-box;min-width: 200px;max-width: 900px;margin: 20px auto;
 <li><strong>shell：</strong> fish</li>
 <li><strong>terminal：</strong> kitty</li>
 <li><strong>显示服务器协议：</strong> wayland + xwayland （考虑wayback中）</li>
-<li><strong>登录守护程序：</strong> greetd（修改fish的配置文件即可，并不需要greetd）</li>
-<li><strong>图形库：</strong> gtk3 gtk4 qt5 qt6（Hyprland好像不需要QT？）</li>
+<li><strong>登录守护程序：</strong>  无（修改fish的配置文件自启start-hyprland即可）</li>
+<li><strong>图形库：</strong> gtk3 gtk4 qt5-base qt6-base（Qt 程序另需 qt5-wayland / qt6-wayland，Hyprland 本身不依赖 Qt）</li>
 <li><strong>身份验证守护进程：</strong> hyprpolkitagent</li>
 <li><strong>应用程序启动器：</strong> fuzzel</li>
 <li><strong>系统信息获取工具：</strong> fastfetch</li>
 <li><strong>文本编辑器：</strong> vim &amp; neovim</li>
-<li><strong>锁屏组件：</strong> hyprlock</li>
-<li><strong>状态栏（面板）：</strong> 未定，暂用waybar</li>
-<li><strong>输入法：</strong> fcitx5</li>
+<li><strong>锁屏组件：</strong> hyprlock（未装 hypridle，暂无自动锁屏与熄屏）</li>
+<li><strong>状态栏（面板）：</strong> waybar</li>
+<li><strong>输入法：</strong> fcitx5（rime 雾凇拼音）</li>
 <li><strong>TUI文件资源管理器：</strong> yazi</li>
 <li><strong>GUI文件资源管理器：</strong> thunar</li>
-<li><strong>图片查看工具GUI：</strong> gradia</li>
-<li><strong>视频查看工具：</strong> VLC</li>
+<li><strong>图片查看工具GUI：</strong> gradia | tensaku</li>
+<li><strong>视频查看工具：</strong> VLC（mpv 作备用）</li>
 <li><strong>图片缩略图功能：</strong> tumbler</li>
 <li><strong>视频缩略图功能：</strong> ffmpegthumbnailer</li>
 <li><strong>PDF缩略图功能：</strong> poppler-glib</li>
-<li><strong>U盘及其他硬盘检测工具：</strong> gvfs-smb</li>
+<li><strong>U盘及其他硬盘检测工具：</strong> gvfs-smb + gvfs-mtp</li>
 <li><strong>压缩解压缩软件：</strong> file-roller</li>
 <li><strong>右键菜单解压缩功能：</strong> thunar-archive-plugin</li>
-<li><strong>壁纸引擎及其GUI：</strong> swww + waypaper | papyrus</li>
-<li><strong>音乐播放工具：</strong> go-musicfox</li>
+<li><strong>壁纸引擎及其GUI：</strong> awww + waypaper（backend = awww）｜papyrus-wallpaper</li>
+<li><strong>音乐播放工具：</strong> go-musicfox | Folia</li>
 <li><strong>多显示器管理工具：</strong> nwg-displays</li>
 <li><strong>屏幕光标工具：</strong> libxcursor(默认) + hyprcursor</li>
 <li><strong>音量调节GUI：</strong> pavucontrol</li>
 <li><strong>亮度调节工具：</strong> brightnessctl</li>
-<li><strong>截图、坐标选取工具：</strong> grim + slurp</li>
+<li><strong>截图、坐标选取工具：</strong> mark-shot（底层 grim + slurp）</li>
 <li><strong>剪切板：</strong> copyq</li>
 <li><strong>磁盘管理TUI工具：</strong> btop</li>
+<li><strong>通知守护进程：</strong> mako</li>
+<li><strong>网络托盘：</strong> nm-applet</li>
+<li><strong>蓝牙托盘：</strong> blueman-applet</li>
+<li><strong>代理客户端：</strong> v2rayN</li>
 </ol></div>
 <div style="font-size:small;margin-top:8px;float:right;"></div>
 

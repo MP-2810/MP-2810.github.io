@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>MP-2810的博客</title><link>https://MP-2810.github.io</link><description>一个普通的计算机爱好者，记录自己的见闻成长</description><copyright>MP-2810的博客</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://github.githubassets.com/favicons/favicon.svg</url><title>avatar</title><link>https://MP-2810.github.io</link></image><lastBuildDate>Wed, 11 Nov 2026 14:24:45 +0000</lastBuildDate><managingEditor>MP-2810的博客</managingEditor><ttl>60</ttl><webMaster>MP-2810的博客</webMaster><item><title>Linux QQ 中文输入异常</title><link>https://MP-2810.github.io/post/Linux%20QQ%20-zhong-wen-shu-ru-yi-chang.html</link><description>### 由AI负责整理
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>MP-2810的博客</title><link>https://MP-2810.github.io</link><description>一个普通的计算机爱好者，记录自己的见闻成长</description><copyright>MP-2810的博客</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://github.githubassets.com/favicons/favicon.svg</url><title>avatar</title><link>https://MP-2810.github.io</link></image><lastBuildDate>Sat, 12 Dec 2026 18:00:18 +0000</lastBuildDate><managingEditor>MP-2810的博客</managingEditor><ttl>60</ttl><webMaster>MP-2810的博客</webMaster><item><title>Linux QQ 中文输入异常</title><link>https://MP-2810.github.io/post/Linux%20QQ%20-zhong-wen-shu-ru-yi-chang.html</link><description>### 由AI负责整理
 # Linux QQ 中文输入异常
 
 ## 1. 现象
@@ -802,34 +802,38 @@ sudo pacman -S vlc-plugins-all
 ```。</description><guid isPermaLink="true">https://MP-2810.github.io/post/hyprland-de-yi-xie-ji-ben-pei-zhi.html</guid><pubDate>Wed, 19 Aug 2026 01:35:22 +0000</pubDate></item><item><title>我的hyprland组件配置清单</title><link>https://MP-2810.github.io/post/wo-de-hyprland-zu-jian-pei-zhi-qing-dan.html</link><description>1. **shell：** fish
 2. **terminal：** kitty
 3. **显示服务器协议：** wayland + xwayland （考虑wayback中）
-4. **登录守护程序：** greetd（修改fish的配置文件即可，并不需要greetd）
-5. **图形库：** gtk3 gtk4 qt5 qt6（Hyprland好像不需要QT？）
+4. **登录守护程序：**  无（修改fish的配置文件自启start-hyprland即可）
+5. **图形库：** gtk3 gtk4 qt5-base qt6-base（Qt 程序另需 qt5-wayland / qt6-wayland，Hyprland 本身不依赖 Qt）
 6. **身份验证守护进程：** hyprpolkitagent
 7. **应用程序启动器：** fuzzel
 8. **系统信息获取工具：** fastfetch
 9. **文本编辑器：** vim &amp; neovim
-10. **锁屏组件：** hyprlock
-11. **状态栏（面板）：** 未定，暂用waybar
-12. **输入法：** fcitx5
+10. **锁屏组件：** hyprlock（未装 hypridle，暂无自动锁屏与熄屏）
+11. **状态栏（面板）：** waybar
+12. **输入法：** fcitx5（rime 雾凇拼音）
 13. **TUI文件资源管理器：** yazi
 14. **GUI文件资源管理器：** thunar
-15. **图片查看工具GUI：** gradia
-16. **视频查看工具：** VLC
+15. **图片查看工具GUI：** gradia | tensaku
+16. **视频查看工具：** VLC（mpv 作备用）
 17. **图片缩略图功能：** tumbler
 18. **视频缩略图功能：** ffmpegthumbnailer
 19. **PDF缩略图功能：** poppler-glib
-20. **U盘及其他硬盘检测工具：** gvfs-smb
+20. **U盘及其他硬盘检测工具：** gvfs-smb + gvfs-mtp
 21. **压缩解压缩软件：** file-roller
 22. **右键菜单解压缩功能：** thunar-archive-plugin
-23. **壁纸引擎及其GUI：** swww + waypaper | papyrus
-24. **音乐播放工具：** go-musicfox
+23. **壁纸引擎及其GUI：** awww + waypaper（backend = awww）｜papyrus-wallpaper
+24. **音乐播放工具：** go-musicfox | Folia
 25. **多显示器管理工具：** nwg-displays
 26. **屏幕光标工具：** libxcursor(默认) + hyprcursor
 27. **音量调节GUI：** pavucontrol
 28. **亮度调节工具：** brightnessctl
-29. **截图、坐标选取工具：** grim + slurp
+29. **截图、坐标选取工具：** mark-shot（底层 grim + slurp）
 30. **剪切板：** copyq
-31. **磁盘管理TUI工具：** btop。</description><guid isPermaLink="true">https://MP-2810.github.io/post/wo-de-hyprland-zu-jian-pei-zhi-qing-dan.html</guid><pubDate>Tue, 18 Aug 2026 22:21:31 +0000</pubDate></item><item><title>Linux命令行禁用Fn媒体键功能的方法</title><link>https://MP-2810.github.io/post/Linux-ming-ling-xing-jin-yong-Fn-mei-ti-jian-gong-neng-de-fang-fa.html</link><description>1. 查看当前模式
+31. **磁盘管理TUI工具：** btop
+32. **通知守护进程：** mako
+33. **网络托盘：** nm-applet
+34. **蓝牙托盘：** blueman-applet
+35. **代理客户端：** v2rayN。</description><guid isPermaLink="true">https://MP-2810.github.io/post/wo-de-hyprland-zu-jian-pei-zhi-qing-dan.html</guid><pubDate>Tue, 18 Aug 2026 22:21:31 +0000</pubDate></item><item><title>Linux命令行禁用Fn媒体键功能的方法</title><link>https://MP-2810.github.io/post/Linux-ming-ling-xing-jin-yong-Fn-mei-ti-jian-gong-neng-de-fang-fa.html</link><description>1. 查看当前模式
 `cat /sys/module/hid_apple/parameters/fnmode`
     0：禁用媒体功能，F键直接触发标准功能（如F1全屏）
     1：媒体优先（默认）
